@@ -1,0 +1,376 @@
+{
+  "format": "mixly-native-block-registry/test-v3",
+  "boards": {
+    "Arduino AVR": {
+      "language": "C/C++"
+    }
+  },
+  "blocks": {
+    "inout_digital_write": {
+      "type": "inout_digital_write",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [],
+      "values": [
+        "PIN",
+        "STAT"
+      ],
+      "statements": [],
+      "shadows": {
+        "PIN": "pins_digital",
+        "STAT": "inout_highlow"
+      },
+      "semantic_hints": [
+        "digital_write"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "pins_digital": {
+      "type": "pins_digital",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [
+        "PIN"
+      ],
+      "values": [],
+      "statements": [],
+      "shadows": {},
+      "semantic_hints": [],
+      "evidence": [
+        "nested_toolbox_default"
+      ],
+      "confidence": 3
+    },
+    "inout_highlow": {
+      "type": "inout_highlow",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [
+        "BOOL"
+      ],
+      "values": [],
+      "statements": [],
+      "shadows": {},
+      "semantic_hints": [
+        "boolean"
+      ],
+      "evidence": [
+        "nested_toolbox_default"
+      ],
+      "confidence": 3
+    },
+    "controls_delay_new": {
+      "type": "controls_delay_new",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [
+        "Time"
+      ],
+      "values": [
+        "DELAY_TIME"
+      ],
+      "statements": [],
+      "shadows": {
+        "DELAY_TIME": "math_number"
+      },
+      "semantic_hints": [
+        "delay"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "math_number": {
+      "type": "math_number",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [
+        "NUM"
+      ],
+      "values": [],
+      "statements": [],
+      "shadows": {},
+      "semantic_hints": [
+        "number"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "variables_get": {
+      "type": "variables_get",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [
+        "VAR"
+      ],
+      "values": [],
+      "statements": [],
+      "shadows": {},
+      "semantic_hints": [
+        "variable_get"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "logic_compare": {
+      "type": "logic_compare",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [
+        "OP"
+      ],
+      "values": [
+        "A",
+        "B"
+      ],
+      "statements": [],
+      "shadows": {},
+      "semantic_hints": [
+        "compare"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "controls_if": {
+      "type": "controls_if",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [],
+      "values": [
+        "IF0"
+      ],
+      "statements": [
+        "DO0"
+      ],
+      "shadows": {},
+      "semantic_hints": [
+        "if"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "inout_digital_read": {
+      "type": "inout_digital_read",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [],
+      "values": [
+        "PIN"
+      ],
+      "statements": [],
+      "shadows": {
+        "PIN": "pins_digital"
+      },
+      "semantic_hints": [
+        "digital_read"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "base_setup": {
+      "type": "base_setup",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [],
+      "values": [],
+      "statements": [
+        "DO"
+      ],
+      "shadows": {},
+      "semantic_hints": [
+        "setup"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "inout_pinmode": {
+      "type": "inout_pinmode",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [],
+      "values": [
+        "PIN",
+        "MODE"
+      ],
+      "statements": [],
+      "shadows": {
+        "PIN": "pins_digital",
+        "MODE": "inout_pinmode_mode"
+      },
+      "semantic_hints": [
+        "pinmode"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "inout_pinmode_mode": {
+      "type": "inout_pinmode_mode",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [
+        "MODE"
+      ],
+      "values": [],
+      "statements": [],
+      "shadows": {},
+      "semantic_hints": [],
+      "evidence": [
+        "nested_toolbox_default"
+      ],
+      "confidence": 3
+    },
+    "logic_operation": {
+      "type": "logic_operation",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [
+        "OP"
+      ],
+      "values": [
+        "A",
+        "B"
+      ],
+      "statements": [],
+      "shadows": {},
+      "semantic_hints": [
+        "logic"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "math_arithmetic": {
+      "type": "math_arithmetic",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [
+        "OP"
+      ],
+      "values": [
+        "A",
+        "B"
+      ],
+      "statements": [],
+      "shadows": {},
+      "semantic_hints": [
+        "arithmetic"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "math_bitwise": {
+      "type": "math_bitwise",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [
+        "OP"
+      ],
+      "values": [
+        "A",
+        "B"
+      ],
+      "statements": [],
+      "shadows": {},
+      "semantic_hints": [
+        "bitwise"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "logic_negate": {
+      "type": "logic_negate",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [],
+      "values": [
+        "BOOL"
+      ],
+      "statements": [],
+      "shadows": {},
+      "semantic_hints": [
+        "not"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "inout_millis": {
+      "type": "inout_millis",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [],
+      "values": [],
+      "statements": [],
+      "shadows": {},
+      "semantic_hints": [
+        "millis"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    },
+    "variables_set": {
+      "type": "variables_set",
+      "boards": [
+        "Arduino AVR"
+      ],
+      "fields": [
+        "VAR"
+      ],
+      "values": [
+        "VALUE"
+      ],
+      "statements": [],
+      "shadows": {},
+      "semantic_hints": [
+        "variable_set"
+      ],
+      "evidence": [
+        "toolbox_top_level"
+      ],
+      "confidence": 4
+    }
+  }
+}
