@@ -1,8 +1,8 @@
 <div align="center">
 
-# Mixly 学生编程助手
+# 自然语言直接生成图形化代码skill-Mixly
 
-**把学生说出的想法，变成能打开、能修改的米思齐积木工程。**
+**告诉你的agent引脚，功能，自动生成图形化代码，方便课堂演示和学生学习**
 
 ![版本](https://img.shields.io/badge/Skill-v2.0-176B87) ![Python](https://img.shields.io/badge/Python-3.10%2B-356392) ![Mixly](https://img.shields.io/badge/Mixly-2.0%20%7C%203.0-00897B)
 
